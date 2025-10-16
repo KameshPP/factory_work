@@ -1,0 +1,61 @@
+/* ========================================== */
+/* Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Outfit:wght@100..900&display=swap');
+@import "tailwindcss";
+
+/* Global font */
+* {
+  font-family: "Outfit", sans-serif;
+}
+
+/* ========================================== */
+/* Friendly, user-centric color variables */
+/* src/index.css or your main CSS file */
+:root {
+  /* Primary colors */
+  --color-primary: #2563EB;        /* Soft Blue - main accent */
+  --color-primary-hover: #1E40AF;  /* Darker Blue - hover/active state */
+
+  /* Secondary colors */
+  --color-secondary: #60A5FA;      
+  --color-secondary-hover: #3B82F6;
+
+  /* Neutral backgrounds & surfaces */
+  --color-bg-light: #F3F4F6;
+  --color-bg-card: #FFFFFF;
+  --color-border: #E5E7EB;
+  --color-muted: #6B7280;
+
+  /* Text */
+  --color-text-dark: #1F2937;
+  --color-text-light: #F9FAFB;
+  --color-text-muted: #6B7280;
+
+  /* Alerts / highlights */
+  --color-accent: #FBBF24;
+  --color-error: #EF4444;
+  --color-success: #22C55E;
+  --color-info: #3B82F6;
+}
+
+/* ========================================== */
+/* Optional utility classes for quick use */
+.bg-primary { background-color: var(--color-primary); }
+.bg-primary-hover:hover { background-color: var(--color-primary-hover); }
+
+.bg-secondary { background-color: var(--color-secondary); }
+.bg-secondary-hover:hover { background-color: var(--color-secondary-hover); }
+
+.text-primary { color: var(--color-primary); }
+.text-secondary { color: var(--color-secondary); }
+.text-dark { color: var(--color-text-dark); }
+.text-muted { color: var(--color-text-muted); }
+
+.border-default { border: 1px solid var(--color-border); }
+.bg-light { background-color: var(--color-bg-light); }
+.bg-card { background-color: var(--color-bg-card); }
+
+.text-error { color: var(--color-error); }
+.text-success { color: var(--color-success); }
+.text-info { color: var(--color-info); }
+.text-accent { color: var(--color-accent); }
